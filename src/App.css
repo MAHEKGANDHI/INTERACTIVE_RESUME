@@ -1,0 +1,228 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.ap {
+  font-size: 2.5rem;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  padding: 20px;
+  text-transform: uppercase;
+  background-color: #0c9d98;
+}
+
+nav {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #0c9d98;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background: #0c9d98;
+  color: #022546;
+  transform: scale(1.1);
+}
+
+h2 {
+  color: #0c9d98;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 30px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  margin: 5px auto;
+  max-width: 300px;
+  border-radius: 5px;
+}
+
+li:hover {
+  transform: scale(1.05);
+  background: #0c9d98;
+  color: #000000;
+}
+
+.con {
+  margin-bottom: 40px;
+}
+
+
+.p1{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: larger;
+
+}
+
+.p2{
+  font-family:'Times New Roman', Times, serif;
+  font-size: large;
+}
+
+/* photu ke liyee */
+
+.about-container {
+  display: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4e4e4e;
+  animation: fadeInZoom 1.5s ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* contact */
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+  color: #0077b5;
+}
+
+.contact-item a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #0077b5;
+}
+
+
+
+
+
+
+
+.projects-container {
+  display: flex;
+  justify-content: space-between; /* Distributes boxes with equal space */
+  align-items: center;
+  gap: 0; /* Remove or set a small value for grid gap */
+  margin-top: 12px;
+  width: 100%;
+}
+
+.project-box {
+  flex: 1 1 0;          /* Each box takes equal width */
+  margin: 0 12px;       /* Side margin adds spacing between boxes */
+  background: #333;  /* Your blue background */
+  border: 2px solid #dedede;
+  border-radius: 12px;
+  padding: 20px 24px;
+  min-width: 155px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.project-box:first-child {
+  margin-left: 0;
+}
+.project-box:last-child {
+  margin-right: 0;
+}
+
+.project-box svg {
+  margin-right: 12px;
+  font-size: 1.6em;
+  color: #b67ef1;
+}
+
+
+
+
+
+
+
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;   /* Even separation */
+  align-items: stretch;
+  flex-wrap: wrap;                  /* Responsive wrap */
+  margin-top: 10px;
+  width: 100%;
+}
+
+.skill-box {
+  flex: 1 1 0;                      /* Equal size */
+  max-width: 160px;                 /* Prevent too wide boxes */
+  min-width: 120px;
+  background: #333;
+  color: #fff;
+  border: 2px solid #dedede;
+  border-radius: 12px;
+  padding: 20px 12px;
+  margin: 0 10px 10px 0;            /* Horizontal and bottom spacing */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;          /* Center skill text */
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.skill-box:first-child { margin-left: 0; }
+.skill-box:last-child { margin-right: 0; }
